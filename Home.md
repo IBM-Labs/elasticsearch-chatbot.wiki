@@ -4,7 +4,7 @@ Build a chatbot
 
 # Long title
 
-Build a chatbot with Watson Assistant that uses Elasticsearch
+Build a chatbot that uses Watson Assistant and Elasticsearch
 
 # Author
 
