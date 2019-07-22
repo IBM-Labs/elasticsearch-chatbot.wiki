@@ -39,13 +39,13 @@ After completing this pattern, you will understand how to:
 
 ## Kubernetes
 
-![](https://github.com/IBM/elasticsearch-chatbot/tree/master/readme_images/kube_architecture.png)
+![](https://github.com/IBM/elasticsearch-chatbot/blob/master/readme_images/kube_architecture.png)
 
 ## Cloud Foundry
 
-![](https://github.com/IBM/elasticsearch-chatbot/tree/master/readme_images/cf_architecture.png)
+![](https://github.com/IBM/elasticsearch-chatbot/blob/master/readme_images/cf_architecture.png)
 
-1. User interacts with chatbot from the React UI by asking question via text.
+1. User interacts with chatbot from the React UI of the mobile application by asking question via text.
 2. React UI sends User's message to the Node.js backend on Cloud Foundry. 
 3. The Node.js backend sends the message to Watson Assistant to determine the intent and entities of the User's message.
 4. The Node.js backend querys the Elasticsearch database based on the intents and entities processed by Watson Assistant.
